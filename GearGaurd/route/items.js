@@ -1,0 +1,8 @@
+const express = require("express");
+const router = express.Router();
+const itemController = require("../controllers/itemController");
+
+router.post("/", itemController.addItem);
+router.get("/", itemController.getAvailableItems);
+
+module.exports = router;
